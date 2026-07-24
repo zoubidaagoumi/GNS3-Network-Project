@@ -1,0 +1,51 @@
+May 16 18:40:44.984 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 16 18:40:44.985 HYPERVISOR: Started on IP = localhost, TCP port = 63584.
+May 16 18:40:45.455 HYPERVISOR: exec_cmd: hypervisor version 
+May 16 18:40:45.456 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips 
+May 16 18:40:45.456 GENERAL: working_dir=C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips
+May 16 18:40:45.456 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\5cbbe067-4e48-4566-987e-9769887ee2d5 
+May 16 18:40:45.457 GENERAL: working_dir=C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\5cbbe067-4e48-4566-987e-9769887ee2d5
+May 16 18:40:45.457 HYPERVISOR: exec_cmd: vm create R2 2 c3725 
+May 16 18:40:45.459 VM: VM R2 created.
+May 16 18:40:45.459 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+May 16 18:40:45.459 HYPERVISOR: exec_cmd: c3725 get_mac_addr R2 
+May 16 18:40:45.460 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+May 16 18:40:45.460 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+May 16 18:40:45.460 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:40:45.461 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+May 16 18:40:45.461 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+May 16 18:40:45.522 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:40:51.118 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:41:01.854 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:41:11.475 HYPERVISOR: exec_cmd: nio create_udp udp-74fea9ca-74cc-4438-9be0-2453c6e17ebd 10004 127.0.0.1 10005 
+May 16 18:41:11.773 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-74fea9ca-74cc-4438-9be0-2453c6e17ebd 
+May 16 18:41:11.774 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:43:09.020 HYPERVISOR: exec_cmd: nio create_udp udp-e8c9220b-5603-4583-90e8-e8e89975cf6e 10016 127.0.0.1 10017 
+May 16 18:43:09.023 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-e8c9220b-5603-4583-90e8-e8e89975cf6e 
+May 16 18:43:09.024 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:47:16.829 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:47:16.829 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+May 16 18:47:16.829 HYPERVISOR: exec_cmd: nio delete udp-74fea9ca-74cc-4438-9be0-2453c6e17ebd 
+May 16 18:47:42.930 HYPERVISOR: exec_cmd: nio create_udp udp-9b97bbdd-ca83-40fc-aed7-97733b6febf3 10004 127.0.0.1 10005 
+May 16 18:47:42.933 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-9b97bbdd-ca83-40fc-aed7-97733b6febf3 
+May 16 18:47:42.933 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:48:24.619 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+May 16 18:48:24.626 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.bin-256.ghost 
+May 16 18:48:24.626 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:48:24.634 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+May 16 18:48:24.635 HYPERVISOR: exec_cmd: vm start R2 
+May 16 18:53:14.748 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:53:14.749 HYPERVISOR: exec_cmd: vm slot_disable_nio R2 0 0 
+May 16 18:53:14.773 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+May 16 18:53:14.775 HYPERVISOR: exec_cmd: nio delete udp-9b97bbdd-ca83-40fc-aed7-97733b6febf3 
+May 16 18:53:41.567 HYPERVISOR: exec_cmd: nio create_udp udp-33b01488-0dfa-4ea5-9f61-a6a372d8a8ed 10002 127.0.0.1 10003 
+May 16 18:53:41.572 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-33b01488-0dfa-4ea5-9f61-a6a372d8a8ed 
+May 16 18:53:41.573 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 18:53:41.573 HYPERVISOR: exec_cmd: vm slot_enable_nio R2 0 0 
+May 16 18:54:09.592 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+May 16 18:54:09.593 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.bin-256.ghost 
+May 16 18:54:09.594 HYPERVISOR: exec_cmd: vm get_status R2 
+May 16 19:00:55.170 HYPERVISOR: exec_cmd: vm extract_config R2 
+May 16 19:00:55.180 HYPERVISOR: exec_cmd: vm extract_config R2 
+May 16 19:13:55.452 HYPERVISOR: exec_cmd: vm extract_config R2 
+May 16 19:13:55.464 HYPERVISOR: exec_cmd: vm extract_config R2 
