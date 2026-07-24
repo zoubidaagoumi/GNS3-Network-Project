@@ -1,0 +1,63 @@
+May 16 18:40:43.854 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 16 18:40:43.855 HYPERVISOR: Started on IP = localhost, TCP port = 64229.
+May 16 18:40:43.917 HYPERVISOR: exec_cmd: hypervisor version 
+May 16 18:40:43.917 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips 
+May 16 18:40:43.922 GENERAL: working_dir=C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips
+May 16 18:40:43.922 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\09ae5f17-240f-44d3-bd3b-1edcd1900973 
+May 16 18:40:43.922 GENERAL: working_dir=C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\09ae5f17-240f-44d3-bd3b-1edcd1900973
+May 16 18:40:43.923 HYPERVISOR: exec_cmd: vm create R1 1 c3725 
+May 16 18:40:43.924 VM: VM R1 created.
+May 16 18:40:43.924 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+May 16 18:40:43.924 HYPERVISOR: exec_cmd: c3725 get_mac_addr R1 
+May 16 18:40:43.925 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+May 16 18:40:43.925 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+May 16 18:40:43.926 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:40:43.927 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+May 16 18:40:43.927 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+May 16 18:40:44.002 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:40:49.356 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:40:54.982 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:41:00.341 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/zoubi/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.bin 
+May 16 18:41:11.066 HYPERVISOR: exec_cmd: nio create_udp udp-78b2ddbf-a260-4869-950b-6d6466639990 10002 127.0.0.1 10003 
+May 16 18:41:11.464 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-78b2ddbf-a260-4869-950b-6d6466639990 
+May 16 18:41:11.465 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:41:18.285 HYPERVISOR: exec_cmd: nio create_udp udp-5a88156c-5c78-4776-a681-b58ca973d212 10008 127.0.0.1 10009 
+May 16 18:41:18.287 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 1 udp-5a88156c-5c78-4776-a681-b58ca973d212 
+May 16 18:41:18.288 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:43:29.282 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:43:29.282 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 NM-1FE-TX 
+May 16 18:43:46.198 HYPERVISOR: exec_cmd: nio create_udp udp-41a88e01-069c-40bd-94f4-89b6dd450a67 10028 127.0.0.1 10029 
+May 16 18:43:46.201 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 0 udp-41a88e01-069c-40bd-94f4-89b6dd450a67 
+May 16 18:43:46.201 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:47:16.825 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:47:16.825 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R1 0 0 
+May 16 18:47:16.826 HYPERVISOR: exec_cmd: nio delete udp-78b2ddbf-a260-4869-950b-6d6466639990 
+May 16 18:47:42.922 HYPERVISOR: exec_cmd: nio create_udp udp-8a7ad8ad-b2b2-4181-8a36-8e062d689a7a 10002 127.0.0.1 10003 
+May 16 18:47:42.925 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-8a7ad8ad-b2b2-4181-8a36-8e062d689a7a 
+May 16 18:47:42.925 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:48:24.627 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+May 16 18:48:24.635 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\zoubi\OneDrive\Desktop\202338060082lab2\project-files\dynamips\c3725-adventerprisek9-mz.124-25d.bin-256.ghost 
+May 16 18:48:24.635 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:48:24.644 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg 
+May 16 18:48:24.645 HYPERVISOR: exec_cmd: vm start R1 
+May 16 18:53:14.576 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:53:14.577 HYPERVISOR: exec_cmd: vm slot_disable_nio R1 0 1 
+May 16 18:53:14.589 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R1 0 1 
+May 16 18:53:14.591 HYPERVISOR: exec_cmd: nio delete udp-5a88156c-5c78-4776-a681-b58ca973d212 
+May 16 18:53:14.671 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:53:14.671 HYPERVISOR: exec_cmd: vm slot_disable_nio R1 1 0 
+May 16 18:53:14.682 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R1 1 0 
+May 16 18:53:14.684 HYPERVISOR: exec_cmd: nio delete udp-41a88e01-069c-40bd-94f4-89b6dd450a67 
+May 16 18:53:14.722 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:53:14.723 HYPERVISOR: exec_cmd: vm slot_disable_nio R1 0 0 
+May 16 18:53:14.743 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R1 0 0 
+May 16 18:53:14.745 HYPERVISOR: exec_cmd: nio delete udp-8a7ad8ad-b2b2-4181-8a36-8e062d689a7a 
+May 16 18:53:15.352 HYPERVISOR: exec_cmd: vm get_status R1 
+May 16 18:53:15.352 HYPERVISOR: exec_cmd: vm stop R1 
+May 16 18:53:15.458 VM: VM R1 shutdown.
+May 16 18:53:15.460 HYPERVISOR: exec_cmd: vm extract_config R1 
+May 16 18:53:15.463 HYPERVISOR: exec_cmd: vm delete R1 
+May 16 18:53:15.463 VM: VM R1 destroyed.
+May 16 18:53:15.466 HYPERVISOR: exec_cmd: hypervisor stop 
+May 16 18:53:15.597 HYPERVISOR: Stopped.
+May 16 18:53:15.597 GENERAL: reset done.

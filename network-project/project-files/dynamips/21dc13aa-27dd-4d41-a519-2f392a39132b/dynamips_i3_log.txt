@@ -1,0 +1,27 @@
+May 24 20:03:22.795 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+May 24 20:03:22.796 HYPERVISOR: Started on IP = localhost, TCP port = 54769.
+May 24 20:03:23.265 HYPERVISOR: exec_cmd: hypervisor version 
+May 24 20:03:23.266 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\zoubi\GNS3\projects\202338060082lab2\project-files\dynamips 
+May 24 20:03:23.266 GENERAL: working_dir=C:\Users\zoubi\GNS3\projects\202338060082lab2\project-files\dynamips
+May 24 20:03:23.266 HYPERVISOR: exec_cmd: ethsw create Switch1 
+May 24 20:03:25.395 HYPERVISOR: exec_cmd: nio create_udp udp-0ba20a83-0724-40b9-b171-c09818b8d383 10007 127.0.0.1 10006 
+May 24 20:03:25.396 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-0ba20a83-0724-40b9-b171-c09818b8d383 
+May 24 20:03:25.413 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-0ba20a83-0724-40b9-b171-c09818b8d383 1 
+May 24 20:03:26.208 HYPERVISOR: exec_cmd: nio create_udp udp-d758903f-4062-4d21-99c0-e78105564528 10027 127.0.0.1 10026 
+May 24 20:03:26.208 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-d758903f-4062-4d21-99c0-e78105564528 
+May 24 20:03:26.214 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-d758903f-4062-4d21-99c0-e78105564528 1 
+May 24 20:11:10.634 HYPERVISOR: exec_cmd: ethsw remove_nio Switch1 udp-d758903f-4062-4d21-99c0-e78105564528 
+May 24 20:11:10.649 HYPERVISOR: exec_cmd: nio delete udp-d758903f-4062-4d21-99c0-e78105564528 
+May 24 20:11:46.214 HYPERVISOR: exec_cmd: nio create_udp udp-b60e682c-f29e-4b6d-8ee1-1e56e3ab99a5 10010 127.0.0.1 10011 
+May 24 20:11:46.215 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-b60e682c-f29e-4b6d-8ee1-1e56e3ab99a5 
+May 24 20:11:46.219 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-b60e682c-f29e-4b6d-8ee1-1e56e3ab99a5 1 
+May 24 20:20:15.127 HYPERVISOR: exec_cmd: ethsw remove_nio Switch1 udp-b60e682c-f29e-4b6d-8ee1-1e56e3ab99a5 
+May 24 20:20:15.134 HYPERVISOR: exec_cmd: nio delete udp-b60e682c-f29e-4b6d-8ee1-1e56e3ab99a5 
+May 24 20:20:31.645 HYPERVISOR: exec_cmd: nio create_udp udp-05c3d76d-3a11-4239-8891-0769a9309fd2 10010 127.0.0.1 10011 
+May 24 20:20:31.646 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-05c3d76d-3a11-4239-8891-0769a9309fd2 
+May 24 20:20:31.651 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-05c3d76d-3a11-4239-8891-0769a9309fd2 1 
+May 24 20:27:53.145 HYPERVISOR: exec_cmd: ethsw remove_nio Switch1 udp-05c3d76d-3a11-4239-8891-0769a9309fd2 
+May 24 20:27:53.150 HYPERVISOR: exec_cmd: nio delete udp-05c3d76d-3a11-4239-8891-0769a9309fd2 
+May 24 20:28:06.942 HYPERVISOR: exec_cmd: nio create_udp udp-1b443142-274c-4ba5-8840-9e952daf99ed 10010 127.0.0.1 10011 
+May 24 20:28:06.942 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-1b443142-274c-4ba5-8840-9e952daf99ed 
+May 24 20:28:06.944 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-1b443142-274c-4ba5-8840-9e952daf99ed 1 
